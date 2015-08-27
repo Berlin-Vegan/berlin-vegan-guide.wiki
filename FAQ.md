@@ -1,4 +1,4 @@
-# 1. Location detection on startup is slow or doesn't work on custom roms like cyanogenmod
+##  1. Location detection on startup is slow or doesn't work on custom roms like cyanogenmod
 
 The Berlin-Vegan app use a network location provider for fast location detection. If you don't have installed google play services you can install an alternative network location provider. 
 
