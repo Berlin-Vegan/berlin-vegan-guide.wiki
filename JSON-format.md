@@ -28,7 +28,6 @@ Fieldname               | Datatype    | Comment
 ----------------------- | ----------- | -------
 district                | string      | district in the city
 publicTransport         | string      | public transport direction description
-email                   | string      | email address for location
 handicappedAccessible   | number      | handicapped accessible<sup>1</sup>
 handicappedAccessibleWc | number      | wc is handicapped accessible<sup>1</sup>
 dog                     | number      | dogs allowed<sup>1</sup>
