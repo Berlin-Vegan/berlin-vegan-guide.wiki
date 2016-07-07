@@ -27,6 +27,7 @@ api-endpoint: http://www.berlin-vegan.de/app/data/GastroLocations.json
 Fieldname               | Datatype    | Comment
 ----------------------- | ----------- | -------
 district                | string      | district in the city
+pictures                | stringarray | url to picture, width, height
 publicTransport         | string      | public transport direction description
 handicappedAccessible   | number      | handicapped accessible<sup>1</sup>
 handicappedAccessibleWc | number      | wc is handicapped accessible<sup>1</sup>
