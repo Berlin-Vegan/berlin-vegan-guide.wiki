@@ -8,7 +8,7 @@ Fieldname               | Datatype    | Comment
 id                      | string      | unique id
 name                    | string      | location name
 street                  | string      | location street address
-citycode                | number      | location citycode
+cityCode                | number      | location citycode
 city                    | string      | location city
 latCoord                | double      | gps lat position
 longCoord               | double      | gps long position
